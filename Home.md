@@ -14,3 +14,4 @@
 - [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
 - [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
+- [`edu`](https://github.com/qu-reeds/edu-log/wiki/) (Educational material)
