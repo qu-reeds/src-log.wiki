@@ -12,4 +12,5 @@
 - [`bio`](https://github.com/qu-reeds/bio-log/wiki/) (Bioscience)
 - [`inf`](https://github.com/qu-reeds/inf-log/wiki/) (News outlets)
 - [`lus`](https://github.com/qu-reeds/lus-log/wiki/) (French language)
+- [`doc`](https://github.com/qu-reeds/doc-log/wiki/) (Documentation)
 - [`vid`](https://github.com/qu-reeds/vid-log/wiki/) (Videos)
