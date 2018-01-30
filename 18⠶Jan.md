@@ -2,6 +2,12 @@
 
 - [x] https://github.com/kevinzakka/linalg
 
+## 19
+
+- [ ] https://github.com/spro/practical-pytorch
+- [ ] https://github.com/jcjohnson/pytorch-examples
+- [ ] https://github.com/yunjey/pytorch-tutorial
+
 ## 20
 
 - [ ] https://github.com/milosgajdos83/gopfield/blob/master/hopfield/network.go
