@@ -4,9 +4,39 @@
 
 ## 19
 
+- [ ] https://github.com/pytorch/pytorch/releases
 - [ ] https://github.com/spro/practical-pytorch
 - [ ] https://github.com/jcjohnson/pytorch-examples
 - [ ] https://github.com/yunjey/pytorch-tutorial
+- [ ] https://github.com/pytorch/text
+- [ ] https://github.com/pytorch/vision
+- [ ] https://github.com/pytorch/audio
+- [ ] https://github.com/bamos/block
+- [ ] https://github.com/locuslab
+- [ ] https://github.com/szagoruyko/attention-transfer
+- [ ] https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
+- [ ] https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
+- [ ] https://github.com/OpenNMT/OpenNMT-py
+- [ ] https://github.com/facebookresearch/Detectron
+- [ ] https://github.com/facebookresearch/FaderNetworks
+- [ ] https://github.com/facebookresearch/ParlAI
+- [ ] https://github.com/lfz/DSB2017
+- [ ] https://github.com/lanpa/tensorboard-pytorch
+- [ ] https://github.com/facebookresearch/visdom
+- [ ] https://github.com/salesforce/pytorch-qrnn
+- [ ] https://github.com/uber/pyro
+- [ ] https://github.com/probtorch/probtorch
+- [ ] https://github.com/pytorch/examples/tree/master/super_resolution
+- [ ] https://github.com/NVIDIA/pix2pixHD
+- [ ] https://github.com/DSKSD/DeepNLP-models-Pytorch
+- [ ] https://github.com/ternaus/TernausNet
+- [ ] https://github.com/dgriff777/a3c_continuous
+- [ ] https://github.com/jwyang/faster-rcnn.pytorch
+- [ ] https://github.com/vincentherrmann/pytorch-wavenet
+- [ ] https://github.com/devendrachaplot/DeepRL-Grounding
+- [ ] https://github.com/lium-lst/nmtpytorch
+- [ ] https://github.com/dnouri/skorch
+- [ ] https://github.com/NVIDIA/sentiment-discovery
 
 ## 20
 
