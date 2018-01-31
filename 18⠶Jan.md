@@ -90,3 +90,6 @@
 ## 30
 
 - [ ] https://github.com/tensorflow/minigo
+- [ ] https://github.com/veugene/spectre_release
+- [ ] https://github.com/veugene/fcn_maker
+- [ ] https://github.com/veugene/data_tools
