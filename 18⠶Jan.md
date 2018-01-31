@@ -93,3 +93,7 @@
 - [ ] https://github.com/veugene/spectre_release
 - [ ] https://github.com/veugene/fcn_maker
 - [ ] https://github.com/veugene/data_tools
+
+## 31
+
+- [ ] https://github.com/dbamman/book-segmentation
