@@ -93,6 +93,7 @@
 - [ ] https://github.com/veugene/spectre_release
 - [ ] https://github.com/veugene/fcn_maker
 - [ ] https://github.com/veugene/data_tools
+- [ ] https://gist.github.com/danijar/720394a9071a03413be8a60852374aa4
 
 ## 31
 
