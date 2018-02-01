@@ -98,3 +98,4 @@
 ## 31
 
 - [ ] https://github.com/dbamman/book-segmentation
+- [ ] https://github.com/Sarasra/models/tree/master/research/capsules
