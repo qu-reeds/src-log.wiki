@@ -98,4 +98,5 @@
 ## 31
 
 - [ ] https://github.com/dbamman/book-segmentation
+- [ ] https://github.com/kimhc6028/soft-decision-tree
 - [ ] https://github.com/Sarasra/models/tree/master/research/capsules
