@@ -8,5 +8,7 @@
 - [ ] https://github.com/harvardnlp/lie-access-memory
 - [ ] https://github.com/sixohsix/twitter/tree/master
 - [ ] https://github.com/naiveoculus/tw
+- [ ] https://github.com/search?l=Python&p=4&q=%22import+twitter%22+%22direct_messages%22+%22cursor%22&type=Code&utf8=%E2%9C%93
 - [ ] https://github.com/sixohsix/twitter/blob/48412378b32b92ca6a0b80770f27158714008a9c/twitter/archiver.py#L213
 - [ ] https://github.com/rinze/nygraph_twitter/blob/9be333c13d17a3b99f5542013c44e1bd943dd1fc/get_data.py#L15-L19
+- [ ] https://github.com/jbn/brittle_wit/blob/b0d5983f1ccb5e0db94764590c07bb3e513d226b/brittle_wit/rest_api/direct_messages.py
