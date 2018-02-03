@@ -16,3 +16,7 @@
 ## 2
 
 - [ ] https://github.com/dantaki/vapeplot
+
+## 3
+
+- [ ] https://github.com/parrt/bookish
