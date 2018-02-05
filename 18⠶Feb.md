@@ -46,3 +46,4 @@
 - [x] https://github.com/lmelvix/machine-learning
 - [ ] https://github.com/rfsantacruz/neural-algebra-classifiers
 - [ ] https://github.com/gcushen/hugo-academic
+- [ ] https://github.com/marcottelab/pepliner/blob/master/R/fasta_tidier.R
