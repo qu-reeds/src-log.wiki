@@ -45,3 +45,4 @@
 - [ ] https://github.com/gusgad/capsule-GAN
 - [x] https://github.com/lmelvix/machine-learning
 - [ ] https://github.com/rfsantacruz/neural-algebra-classifiers
+- [ ] https://github.com/gcushen/hugo-academic
