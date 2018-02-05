@@ -28,3 +28,18 @@
 ## 4
 
 - [ ] https://github.com/yutannihilation/gghighlight/
+
+## 5
+
+- [ ] https://github.com/aisummary/awesome-capsule-networks
+- [ ] https://github.com/Sarasra/models
+- [ ] https://github.com/naturomics/CapsNet-Tensorflow
+- [ ] https://github.com/bourdakos1/capsule-networks
+- [ ] https://github.com/JunYeopLee/capsule-networks
+- [ ] https://github.com/jaesik817/adv_attack_capsnet
+- [ ] https://github.com/thibo73800/capsnet-traffic-sign-classifier
+- [ ] https://github.com/gyang274/capsulesEM
+- [ ] https://github.com/gram-ai/capsule-networks
+- [ ] https://github.com/higgsfield/Capsule-Network-Tutorial
+- [ ] https://github.com/XifengGuo/CapsNet-Keras
+- [ ] https://github.com/gusgad/capsule-GAN
