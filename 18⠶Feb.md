@@ -43,4 +43,4 @@
 - [ ] https://github.com/higgsfield/Capsule-Network-Tutorial
 - [ ] https://github.com/XifengGuo/CapsNet-Keras
 - [ ] https://github.com/gusgad/capsule-GAN
-- [ ] https://github.com/lmelvix/machine-learning
+- [x] https://github.com/lmelvix/machine-learning
