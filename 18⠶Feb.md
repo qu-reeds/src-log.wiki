@@ -47,3 +47,7 @@
 - [ ] https://github.com/rfsantacruz/neural-algebra-classifiers
 - [ ] https://github.com/gcushen/hugo-academic
 - [ ] https://github.com/marcottelab/pepliner/blob/master/R/fasta_tidier.R
+
+## 6
+
+- [x] http://nbviewer.jupyter.org/gist/genkuroki/3d6dbf52a3e52eb7c664bc88632c81d3
