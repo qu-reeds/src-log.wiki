@@ -53,3 +53,7 @@
 - [x] http://nbviewer.jupyter.org/gist/genkuroki/3d6dbf52a3e52eb7c664bc88632c81d3
 - [ ] https://gist.github.com/gizmaa/7214002
 - [ ] https://github.com/Mrgemy95/Tensorflow-Project-Template
+
+## 8
+
+- [ ] https://github.com/init27Lab/DL-Toolkit
