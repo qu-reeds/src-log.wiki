@@ -57,3 +57,4 @@
 ## 8
 
 - [ ] https://github.com/init27Lab/DL-Toolkit
+- [x] https://colab.research.google.com/notebook#fileId=1Sy0xnfXIrPpahSDhaicchSf82fn5CHjs
