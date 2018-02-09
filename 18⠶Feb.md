@@ -60,3 +60,7 @@
 - [x] https://colab.research.google.com/notebook#fileId=1Sy0xnfXIrPpahSDhaicchSf82fn5CHjs
 - [ ] https://github.com/ageron/handson-ml/blob/master/extra_capsnets.ipynb
 - [ ] https://github.com/mattjj/autodidact
+
+## 9
+
+- [ ] https://github.com/kaldi-asr/kaldi
