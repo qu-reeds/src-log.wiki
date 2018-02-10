@@ -64,3 +64,7 @@
 ## 9
 
 - [ ] https://github.com/kaldi-asr/kaldi
+
+## 10
+
+- [ ] https://github.com/antimatter15/ocrad.js/
