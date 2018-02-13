@@ -80,3 +80,4 @@
 ## 13
 
 - [ ] https://github.com/hoshsadiq/adblock-nocoin-list/
+- [ ] https://github.com/SimonBiggs/scriptedforms
