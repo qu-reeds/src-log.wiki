@@ -86,3 +86,4 @@
 
 - [ ] https://gist.github.com/schochastics/2f83532f04729321b06822fbaa98f3ab
 - [ ] https://github.com/AdamSpannbauer/keras_image_r_python
+- [ ] https://github.com/nichtich/wikidata-taxonomy
