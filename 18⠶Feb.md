@@ -88,6 +88,15 @@
 - [ ] https://github.com/AdamSpannbauer/keras_image_r_python
 - [ ] https://github.com/nichtich/wikidata-taxonomy
 
+## 18
+
+- [ ] https://github.com/jensengroup/get_conformations
+  - http://proteinsandwavefunctions.blogspot.co.uk/2018/02/getconformationspy-simple-script-to.html
+
+## 19
+
+- https://mobile.twitter.com/kristen_naegle/status/965668443591757824
+
 ## 20
 
 - [ ] https://github.com/suomela/gitwdiff
